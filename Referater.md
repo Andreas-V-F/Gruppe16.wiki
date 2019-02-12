@@ -1,1 +1,1 @@
-* [[Uge 7]]
+* [[Uge 7 - Vejledermøde]]
