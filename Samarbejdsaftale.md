@@ -33,7 +33,7 @@
 - Logbog vil foregå på Github, hvor det bliver skrevet af en fra gruppen. Denne person sørger for at skrive logbog for den pågældende uge. Alle skal alligevel sørge for at hjælpe.
 
 ### Konflikter
-- I tilfælde at et gruppemedlim ikke udfører det arbejde der forventes vil der være en række konsekvenser ud fra omfanget af det ikke udførte arbejde.
+- I tilfælde at et gruppemedlem ikke udfører det arbejde der forventes vil der være en række konsekvenser ud fra omfanget af det ikke udførte arbejde.
   - Internt møde
     - Vejleder inddragelse
     - Udmeldelse af gruppen
