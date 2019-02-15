@@ -1,6 +1,6 @@
 ### Vejledningsforløb
-Starter ud med en “Where are we now” segment
-Spørgsmål til projektet
+# Starter ud med en “Where are we now” segment
+# Spørgsmål til projektet
 Mål for næste gang
 
 ### Forberedelse
