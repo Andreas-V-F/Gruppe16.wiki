@@ -18,3 +18,26 @@
 ### Dagsorden
 
 ### Referat
+
+# Søndag
+### Lokation
+* Discord
+
+### Tidspunkt
+* 20:00 - 22:00
+
+### Tilstede
+* Alexander
+* Andreas A.
+* Lukas
+* Anders
+* Andreas F.
+* Mikkel
+
+### Forberedelse
+* Intet forberedelse
+
+### Dagsorden
+* Ideer til problemstilling
+
+### Referat
