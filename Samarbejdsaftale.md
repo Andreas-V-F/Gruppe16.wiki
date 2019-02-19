@@ -6,7 +6,7 @@
 - Gruppen forventer at møde hver tirsdag, der er dog ikke et bestemt mødetidspunkt. Tidspunktet vil blive aftalt inden gruppen møder op om tirsdagen. Der arbejdes til kl. 16, medmindre andet er aftalt.
 
 ### Arbejdssted
-- Mødestedet vil foregå i lokale xxx, medmindre der aftales et andet mødested.
+- Mødestedet vil foregå i lokale ø20-603-2 Gr.A, medmindre der aftales et andet mødested.
 - Mødepligt om tirsdagen.
 
 ### Fravær
