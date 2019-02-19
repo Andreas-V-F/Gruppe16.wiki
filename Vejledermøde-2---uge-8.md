@@ -14,6 +14,8 @@
 * SDU-mail
 
 ### Til næste gang
+* Projektforslag
+
 
 
 ### Eventuelt
@@ -26,4 +28,4 @@
 * Mangler faglig og personlig motivationsafsnit.
 * Forvent 10-12 timers arbejde om ugen.
 * Belbin så fint ud, men mangel på organisator kan blive et problem, pga. mangel af effektivitet.
-
+* Forventes at vi arbejder torsdag også.
