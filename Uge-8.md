@@ -15,10 +15,12 @@
 
 ### Forberedelse
 * Lav belbin teamrolle test online
+* Uddrag af projektgrundlag (review)
 
 ### Dagsorden
 * Snakke om belbin teamroller + lav diagram over belbin teamroller i gruppen
 * Lav vejlederaftale færdig
+* Arbejde videre med projektgrundlag
  
 
 ### Referat
