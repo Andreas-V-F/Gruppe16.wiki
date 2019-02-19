@@ -14,12 +14,12 @@
 * Mikkel
 
 ### Forberedelse
-*Forventet at man har læst det vi har fået udleveret
+* Forventet at man har læst det vi har fået udleveret
 
 ### Dagsorden
-*Lær hinanden at kende
-*Start-up med projektet
-*Første vejledermøde
+* Lær hinanden at kende
+* Start-up med projektet
+* Første vejledermøde
 
 ### Referat
 
