@@ -4,7 +4,7 @@
 * Mål for næste gang.
 
 ### Forberedelse og Teamets forventninger til vejleder
-* Indkaldelse sker ved mail senest søndag kl 23:59..
+* Indkaldelse sker ved mail senest søndag kl 23:59.
 * Dagsorden til hvert møde sendes senest mandag kl 12:00 med link til github.
 * Stof vejleder skal gennemgå skal senest sendes søndag kl 23:59.
 * Vi har en ny ordstyrer hvert møde.
