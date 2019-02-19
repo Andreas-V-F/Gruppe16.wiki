@@ -11,6 +11,7 @@
 * Projektgrundlag
 * Belbin teamroller
 * Vejleder- og samarbejdsaftale
+* SDU-mail
 
 ### Til næste gang
 
