@@ -3,7 +3,7 @@
 * Ø28-508b-2
 
 ### Tidspunkt
-* 10:00 - xx:xx
+* 10:00 - 14:00
 
 ### Tilstede
 * Alexander
