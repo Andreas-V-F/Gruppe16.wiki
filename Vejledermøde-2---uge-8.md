@@ -1,22 +1,20 @@
 ### Forberedelse
-* Valg af mødeleder og referent
-* Wiki på TV-skærmen
+* Uddrag af projektgrundlag klar
 
 ### Deltagere
-* Til stede
-* Fraværende
+* Til stede: Alle
 
 ### Siden sidst
-
+* Vi mødtes om søndagen og lavede projektgrundlag
 
 ### Specifikke punkter
-
+* Projektgrundlag
+* Belbin teamroller
+* Vejleder- og samarbejdsaftale
 
 ### Til næste gang
 
 
 ### Eventuelt
 
-### Næste møde
-* Tid
-* Indkalder
+# Referat af vejledermødet
