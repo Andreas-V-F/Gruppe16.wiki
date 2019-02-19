@@ -19,3 +19,9 @@
 ### Eventuelt
 
 # Referat af vejledermødet
+* Vi skal huske på at indkalde til vejledermøde (eller fravælge hvis det ikke skal benyttes)
+* Vi beholder umiddelbart vores vejledertid klokken 13.
+* Vores problemstilling virker fin og "svær" nok. 
+* Uddybe problemstillingen og fokusere den.
+* Mangler faglig og personlig motivationsafsnit.
+* 
