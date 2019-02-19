@@ -24,4 +24,5 @@
 * Vores problemstilling virker fin og "svær" nok. 
 * Uddybe problemstillingen og fokusere den.
 * Mangler faglig og personlig motivationsafsnit.
+* Forvent 10-12 timers arbejde om ugen.
 * 
