@@ -10,7 +10,6 @@
 ### Specifikke punkter
 * Hvor er vi nu?
 * Er projektforslag godt nok? hvad kunne evt. ændres?
-* 
 * SDU-mail til Rune (Ja vi bliver ved med at spørge)
 * Hvad skal laves til næste gang?
 
