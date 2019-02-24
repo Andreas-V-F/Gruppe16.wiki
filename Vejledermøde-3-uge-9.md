@@ -7,7 +7,7 @@
 ### Siden sidst
 * Vi har lavet og afleveret projektforslag
 
-### Specifikke punkter
+### Specifikke punkter / Dagsorden
 * Hvor er vi nu?
 * Er projektforslag godt nok? hvad kunne evt. ændres?
 * SDU-mail til Rune (Ja vi bliver ved med at spørge)
