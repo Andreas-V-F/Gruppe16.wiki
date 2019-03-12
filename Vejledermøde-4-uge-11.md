@@ -23,6 +23,6 @@
 ### Eventuelt
 
 # Referat af vejledermødet
-* 
-* 
-* 
+* Vi skriver til vores OL lærer for at finde ud af hvad der skal ske med business casen.
+* Postersession. Vi møder næste uge klokken 13. 6 grupper; tager 3 ½ time.
+* Inceptionsdokument. Sørg for at få lavet noget på domænemodellen, så der kan arbejdes videre iterativt.
