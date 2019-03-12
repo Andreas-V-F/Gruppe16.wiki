@@ -28,4 +28,4 @@
 * Inceptionsdokument. Sørg for at få lavet noget på domænemodellen, så der kan arbejdes videre iterativt.
 * Risikodelen - hold det relevant til gruppen og ikke potentielle ansatte hos EG Team online.
 * rkgr@mmmi.sdu.dk
-* * l
+* Lav mange usecases.
