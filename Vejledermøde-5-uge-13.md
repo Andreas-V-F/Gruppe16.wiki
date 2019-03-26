@@ -76,11 +76,11 @@ Sprint (Small, Medium, Large, XL)
   - Ret (L)
   - Notat (XL)
 
-(Hvor langtid det tager delt ud i small, medium, large, extra large)
-Small: nogle få timer
-Medium: halv dag
-Large: en dag
-Extra large: Virkelig langt tid?
+- (Hvor langtid det tager delt ud i small, medium, large, extra large)
+  - Small: nogle få timer
+  - Medium: halv dag
+  - Large: en dag
+  - Extra large: Virkelig langt tid?
 
 ### Burndown chart
 - Hvor mange timer tilbage der er i sprintet
