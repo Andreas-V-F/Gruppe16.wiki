@@ -23,6 +23,13 @@
 * Indkalder
 
 # Referat af fælles vejledermøde
+### Gruppens beslutning i vejledermødet
+- Andreas Vinggaard er scrum master
+- To personer er product owner
+  - Lukas og Mikkel
+- Ingen burndown-chart, da vi ikke har så meget erfaring i scrum, kode og projekt håndtering.
+- Stand up hver gang vi mødes, hhv. hver tirsdag og fredag, så vi kan hvad vi har lavet, hvad vi skal i gang med, og hvilke blokeringer der er.
+
 ### Backlog
 - Alle opgaver i projektet
 
