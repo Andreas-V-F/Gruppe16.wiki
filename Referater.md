@@ -1,5 +1,5 @@
-* [[Vejledermøde 1 uge 7]]
-* [[Vejledermøde 2 uge 8]]
+* [[Vejledermøde 1   uge 7]]
+* [[Vejledermøde 2   uge 8]]
 * [[Vejledermøde 3 uge 9]]
 * [[Vejledermøde 4 uge 11]]
 * [[Vejledermøde 5 uge 13]]
