@@ -47,9 +47,11 @@
 * Postersession: 
 
 Nice to have, need to have
+
 Prioter hvad der vigtigst når det skal udvikles
 
 De kritiske risici kunne appellere mere til usecases
+
 Hvad vil vi gøre for at modarbejde de risici
 
 Metoder mangler 
