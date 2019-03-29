@@ -10,7 +10,6 @@
 * Andreas A.
 * Lukas
 * Anders
-* Andreas F.
 * Mikkel
 
 ### Forberedelse
@@ -20,3 +19,28 @@
 * Postersession
 
 ### Referat
+
+
+# Fredag
+### Lokation
+* Hjemmefra
+
+### Tidspunkt
+* Hele dagen
+
+### Tilstede
+* Alexander
+* Andreas A.
+* Lukas
+* Anders
+* Andreas F.
+* Mikkel
+
+### Forberedelse
+* 
+
+### Dagsorden
+* Færdiggørelse af inceptionsdokumentet
+
+### Referat
+* Vi brugte det meste af dagen på at lave inceptionsdokumentet færdigt
