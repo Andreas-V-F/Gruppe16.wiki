@@ -57,12 +57,20 @@ Hvad vil vi gøre for at modarbejde de risici
 Metoder mangler 
 
 Hvad andre grupper har inkluderet:
+
 Metoder:
+
 Github
+
 Scrum
+
 Parprogrammering
+
 Teamprogrammering
+
 Systemafgrænsning
+
 Problemtræ
+
 Brainstorm
 
