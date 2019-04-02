@@ -34,5 +34,4 @@ Medicin udlevering - prioter det kun hvis vi kan retfærdigøre det
 
 Krypter passwords i databasen
 
-
-
+Prioter at få lavet kode over at det skal være pæn kode (refactor senere)
