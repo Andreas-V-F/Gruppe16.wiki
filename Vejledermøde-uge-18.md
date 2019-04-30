@@ -20,4 +20,5 @@
 
 * Skriv hvorfor vi har taget ting ud fra scrum i scrumbut. Reflekter over det, hvorfor er det godt, hvorfor er det skidt.
 * Evaluer vores valg og hvad har vi lært og fået ud af det.
-
+* Forklar discord.
+* 
