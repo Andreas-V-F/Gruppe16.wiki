@@ -5,44 +5,19 @@
 ### Tidspunkt
 * 10:00 - 14:00
 
-### Tilstede
-* Alexander
+### Attendee
+* Mads
 * Andreas A.
 * Lukas
-* Anders
+* Steffen
 * Andreas F.
 * Mikkel
 
-### Forberedelse
-* Forventet at man har læst det vi har fået udleveret
+### Preparation
+* Nothing
 
-### Dagsorden
-* Lær hinanden at kende
-* Start-up med projektet
-* Første vejledermøde
+### Agenda
+* Ideas for project
 
 ### Referat
-* [[Vejledermøde 1   uge 7]]
-
-# Søndag
-### Lokation
-* Discord
-
-### Tidspunkt
-* 20:00 - 22:00
-
-### Tilstede
-* Alexander
-* Andreas A.
-* Lukas
-* Anders
-* Andreas F.
-* Mikkel
-
-### Forberedelse
-* Intet forberedelse
-
-### Dagsorden
-* Ideer til problemstilling
-
-### Referat
+* 
